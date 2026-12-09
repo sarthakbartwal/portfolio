@@ -1,175 +1,291 @@
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap");
-body {
-  font-family: "Montserrat", sans-serif;
-  margin: 0%;
+/* Shared design: navbar, cards, buttons, footer, dark mode, animations */
+@import url("../style.css");
+
+/* ---------- Blog home ---------- */
+h1 {
+  text-align: center;
 }
-.heading {
-  font-size: 3rem;
-  margin-bottom: 2rem;
+.pro {
+  margin: 0;
+  font-size: clamp(2.5rem, 7vw, 4rem);
+  font-weight: 800;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rise 0.8s var(--ease) both;
+}
+.hero .hero-img {
+  max-width: 300px;
+}
+.hey {
+  margin: 0 0 2rem;
+  padding: 0 1.25rem;
+  text-align: center;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  animation: rise 0.9s var(--ease) both;
+}
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 1.5rem;
+  max-width: 850px;
+  margin: auto;
+  padding: 0 1.25rem;
+}
+.blog-grid .section {
+  padding: 0;
+}
+.blog-grid .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+.blog-grid .container p {
+  flex: 1;
+  margin-bottom: 1.25rem;
 }
 .quik {
   text-align: center;
 }
-.button {
-  background-color: #3b82f6;
-  border-radius: 1rem 1rem;
-  color: white;
-  padding: 15px 30px;
 
-  text-decoration: none;
-  display: inline-block;
-  font-size: 15px;
-  margin: 3px 2px;
-  cursor: pointer;
-}
-.container {
-  background-color: #e7e5e4;
-  padding-left: 1rem;
-  text-align: center;
-}
-.container-centre {
-  max-width: 600px;
-  margin: auto;
-}
-.foot {
-  margin-bottom: 0rem;
-  background-color: #3b82f6;
-  width: 100%;
-  height: 8rem;
-  text-align: center;
-  color: white;
-  border-top-right-radius: 1rem;
-  border-width: 66rem;
-}
-.elements {
-  display: inline;
-  padding: 2rem;
-  padding-top: 5rem;
-}
-h1 {
-  text-align: center;
-}
-.hero .hero-img {
-  display: block;
-  max-width: 300px;
-  margin: auto;
-}
-:root {
-  --primary-color: #3b82f6;
-  --secondary-color: #a8a29e;
-  --off-white: purple;
-  --bold-color: #1c1917;
-}
-.hey {
-  text-align: center;
-  font-size: 2rem;
+/* ---------- Individual blog posts ---------- */
+.heading {
+  font-size: clamp(2rem, 6vw, 3rem);
+  margin-bottom: 2rem;
 }
 .intro {
-  color: #2563eb;
+  color: var(--primary-color);
 }
 .links {
   text-decoration: none;
   color: #0000;
 }
-.navigation {
-  background-color: var(--primary-color);
-  color: #171717;
-  border-bottom-left-radius: 0.5rem;
-  padding: 1rem 0rem;
+/* =====================================================
+   Blog posts (blog2.html and blog3.html)
+   ===================================================== */
+body:has(.all) {
+  background: var(--page-color);
 }
-.non-bullet {
-  list-style: none;
-  padding: orem 1rem;
+
+/* ---------- cover: logo picture + title ---------- */
+body > .navigation + .hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem 3rem;
+  max-width: 1040px;
+  margin: 1.5rem auto 0;
+  padding: clamp(2rem, 6vw, 3.5rem) 1.5rem;
+  border-radius: 1.75rem;
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(59, 130, 246, 0.55),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 90% 90%,
+      rgba(139, 92, 246, 0.55),
+      transparent 45%
+    ),
+    #11142a;
+  box-shadow: var(--shadow);
 }
-.list-inline {
-  display: inline;
-  padding: 0rem 0rem;
+body > .navigation + .hero .hero-img {
+  width: 180px;
+  height: 180px;
+  margin: 0;
+  padding: 1rem;
+  object-fit: contain;
+  background: white;
+  border-radius: 1.5rem;
+  filter: none;
 }
-.navigation .link {
+.post-title {
+  margin: 0;
   color: white;
-  text-align: right;
+  text-align: left;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  animation: rise 0.8s var(--ease) both;
 }
-.navigation .pills {
-  text-align: right;
+
+.all {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
 }
-.navigation.nav-brand {
-  font-style: #18181b;
-  font-size: 2rem;
+body > .all {
+  max-width: 1080px;
 }
-.navigation.link-active {
-  font-weight: bold;
+
+/* ---------- topic bar (stays under the navbar) ---------- */
+.post-topics {
+  position: sticky;
+  top: 4.6rem;
+  z-index: 10;
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  margin: 1.25rem 0;
+  padding: 0.6rem;
+  border: 1px solid var(--line-color);
+  border-radius: 3rem;
+  background: var(--card-color);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  scrollbar-width: none;
 }
-.link {
+.post-topics a {
+  flex: none;
+  padding: 0.35rem 0.9rem;
+  border-radius: 2rem;
+  color: var(--bold-color);
+  font-size: 0.82rem;
+  font-weight: 500;
   text-decoration: none;
-  padding-left: 1rem;
-  padding-right: 1rem;
+  transition:
+    background 0.2s,
+    color 0.2s;
 }
-.hone {
-  display: inline-block;
-  max-width: 45rem;
-  margin-bottom: 0%;
-  max-height: 20rem;
-  background-color: #000;
-  color: white;
-  border-radius: 0.5rem 0.5rem;
-  border: 2px solid white;
+.post-topics a:first-child {
+  margin-left: auto;
 }
-.htwo {
-  display: inline-block;
-  max-width: 45rem;
-  margin-bottom: 0%;
-  max-height: 30rem;
-  background-color: #000;
-  color: white;
-  border-radius: 0.5rem 0.5rem;
-  border: 2px solid white;
+.post-topics a:last-child {
+  margin-right: auto;
 }
-.hthree {
-  display: inline-block;
-  background-color: #000;
+.post-topics a:hover {
+  background: var(--gradient);
   color: white;
-  max-width: 45rem;
-  margin-bottom: 0%;
-  max-height: 25rem;
-  border-radius: 0.5rem 0.5rem;
-  border: 2px solid white;
+}
+
+/* ---------- section cards ---------- */
+.all {
+  counter-reset: topic;
+}
+.hone,
+.htwo,
+.hthree,
+.hfour {
+  counter-increment: topic;
+  margin-top: 1.5rem;
+  padding: clamp(1.4rem, 5vw, 2.75rem);
+  border: 1px solid var(--line-color);
+  border-radius: 1.5rem;
+  background: var(--card-color);
+  box-shadow: var(--shadow);
+  overflow-wrap: break-word;
+  scroll-margin-top: 10rem;
+  line-height: 1.85;
 }
 .i1 {
-  padding-right: 30rem;
-  margin-bottom: 0%;
+  margin: 0 0 1rem;
+  font-size: clamp(1.35rem, 3.5vw, 1.75rem);
+  line-height: 1.3;
 }
-.i2 {
-  padding-right: 17rem;
-  margin-bottom: 0%;
+.i1::before {
+  content: counter(topic, decimal-leading-zero);
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+  color: var(--primary-color);
 }
-#thanks {
-  font-size: 3rem;
-  padding: 0rem 1rem;
+.all p {
+  margin: 0 0 1rem;
 }
-.lists {
-  display: inline;
+.all h4 {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1.05rem;
 }
-.lists1 {
-  display: flex;
-  float: right;
+.all ul {
+  margin: 0;
+  padding-left: 1.2rem;
 }
-.all {
-  margin: 0 auto;
-  padding-left: 20rem;
+.all li {
+  margin-bottom: 0.45rem;
 }
-.hfour {
-  background-color: #000;
-  color: white;
-  display: inline-block;
-  max-width: 45rem;
-  margin-bottom: 0%;
-  max-height: 30rem;
-  border-radius: 0.5rem 0.5rem;
-  border: 2px solid white;
+.all li::marker {
+  color: var(--primary-color);
 }
-.links {
-  color: #0000;
+.links1 {
+  color: var(--primary-color);
+  font-weight: 700;
 }
-#thanks {
-  padding-right: 2rem;
+
+/* ---------- pictures ---------- */
+.post-figure {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+.post-zoom {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--line-color);
+  border-radius: 1rem;
+  background: linear-gradient(135deg, #eef2ff, #f5f3ff);
+  cursor: zoom-in;
+  transition:
+    transform 0.3s var(--ease),
+    box-shadow 0.3s;
+}
+.post-zoom:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+.post-zoom .hero-img,
+.all .post-zoom .hero-img {
+  display: block;
+  max-width: 100%;
+  max-height: 380px;
+  height: auto;
+  margin: auto;
+  border-radius: 0.5rem;
+  filter: none;
+  animation: none;
+}
+.post-figure figcaption {
+  margin-top: 0.6rem;
+  color: var(--secondary-color);
+  font-size: 0.8rem;
+}
+
+/* picture beside the text on wide screens */
+@media (min-width: 860px) {
+  .is-side {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 2.5rem;
+  }
+  .is-side .post-figure {
+    margin: 0;
+  }
+  .is-side.is-flipped .post-figure {
+    order: -1;
+  }
+}
+
+/* ---------- enlarged picture ---------- */
+.post-lightbox {
+  max-width: 94vw;
+  max-height: 92vh;
+  padding: 0.75rem;
+  border: 0;
+  border-radius: 1rem;
+  background: white;
+  cursor: zoom-out;
+}
+.post-lightbox::backdrop {
+  background: rgba(8, 10, 22, 0.85);
+}
+.post-lightbox img {
+  display: block;
+  width: min(1100px, 90vw);
+  max-height: 86vh;
+  object-fit: contain;
 }

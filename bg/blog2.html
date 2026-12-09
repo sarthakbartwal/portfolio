@@ -1,90 +1,174 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>profile</title>
-</head>
-<link href="sting.css" rel="stylesheet">
-<body>
-    <header class="hero" >
-        <img  class="hero-img" src ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTITcnU54_gARMvZrCpIBu3uH_6mxQjG65ni2h7dYHIKsHkEHuKKwVTLIJl5RWJYMagOtk&usqp=CAU" />
-     <header>    t
-        <div style="height:2vh"></div>
-<div class="all">
-    <div class="hone">
-        <h3 class="i1">What is Github?</h3>
-        <p class="bodycolor">
-            <strong>Github</strong> is an <em>internet hosting service</em> for software development and others.It's an service where user can summon their different projects,contents etc.in files  called as Repository.The site provide social-networking features  such as followers and a graph to display how user work on their Repository.
-            </p>
-        </div>
-        <div>
-        <div style="margin-top: 2rem;" class="htwo">
-            <h3 class="i1">Create a repository:</h3>
-                <img  class="hero-img" src ="https://pages.github.com/images/user-repo@2x.png" />
-             <p class="bodycolor">
-                Go to Github make your first repository.You can make your repository private or public to all to showcase your projects. Repository is simply  modified name of a folder that contains your projects files,image etc.  </p>
-           </ul>
-        </div>
-        </div>
-        <div style="margin-top: 2rem;" class="hthree">
-            <h3 class="i1">Clone A repository:</h3>    
-        <header class="hero" >
-            <img  class="hero-img" src ="../img/img1.png" />
-        <header>
-        <p class="bodycolor">
-        Cloning can be simply be defined as <em>copying.</em>You can clone a repository
-        from <a class="links1" href="https://github.com/">Github.com</a>or by passing the above git command in terminal to your local machine.
-    <div>Cloning a repository copies down all the  repository data including all files,folder of the project.By this you can also contribute to someone repository such as by fixing an issue in other repository etc.</div>
-    
-    </p>
-    </div>
-    <div style="margin-top: 2rem;" class="hthree">
-        <h3 class="i1">Pushing in Github:</h3>    
-    <header class="hero" >
-        <img  class="hero-img" src ="../img/img2.png" />
-    <header>
-    <p class="bodycolor">
-        An owner can make changes to it repository files by adding  ,commiting  and then pushing the changes  to original files.WE can do all these operations by the above git commands, 
-<div>Commit in github is a certified text which  define about the changes the user done to its files . Pushing means the user finally want to merge its change to the original files. </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React Overview | Sarthak Bartwal</title>
+    <link href="sting.css" rel="stylesheet" />
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <nav class="navigation">
+      <div class="nav-brand">Babbu.com</div>
+      <ul class="non-bullet pills">
+        <li class="list-inline">
+          <a class="link link-active" href="../index.html">Home</a>
+        </li>
+        <li class="list-inline">
+          <a class="link link-active" href="../pr/project.html">Projects</a>
+        </li>
+        <li class="list-inline">
+          <a class="link link-active" href="blog.html">Blog</a>
+        </li>
+      </ul>
+    </nav>
 
-</p>
-</div>
-<div style="margin-top: 2rem;" class="hthree">
-    <h3 class="i1">Branch in Github:</h3>    
-<header class="hero" >
-    <img  class="hero-img" src ="../img/img6.png" />
-<header>
-<p class="bodycolor">
-   A branch is a version of the repository which allow user to develop,fix an issue or bug  which is in a repository.A project contains a multiple branch.When you want to alter or fix an bug You create an new branch to summarize your changes.
-   Afterwards the changes you made is merged into a default branch named as Master branch. A repository contain only one single master branch.
-</p>
-</div>
-<div style="margin-top: 2rem;" class="hfour">
-    <h3 class="i1">Pulling request:</h3>    
-<header class="hero" >
-    <img  class="hero-img" src ="../img/img3.png" />
-<header>
-<p class="bodycolor">
-    Pull requests are features that let you tell other about changes you' made to repository on Github.
-    By pull request you can fix an issue on other repository.
-    
-    <div>
-        <h4 style="padding-left:1.5rem;">Working of Pull Request-</h4>
+    <header class="hero">
+      <img
+        class="hero-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2iMSDzUGd9pGBISz5W9Qtma2VNF4ibrsV_2025Q3G-Q7sdsc6Wvnjvlw4KYBxH1leDUk&usqp=CAU"
+        alt=""
+      />
+    </header>
+
+    <div class="all">
+      <div class="hone">
+        <h3 class="i1">What is React?</h3>
+        <p class="bodycolor">
+          <strong>React</strong> is an open-source JavaScript library for
+          building user interfaces, created at Facebook (now Meta).
+        </p>
         <ul>
-            <li>A developer creates the solution in branch in their local repo.</li>
-            <li>After that,the branch is pushed to the public Github repository.</li>
-            <li>The developer than files a pull request via Github</li>
-            <li>The one which is owner of the repo review the changes and then alter it acccordingly</li>
+          <li>
+            It focuses on the view layer: what the user sees and interacts with.
+          </li>
+          <li>
+            It is popular for single-page applications, and React Native brings
+            the same ideas to mobile apps.
+          </li>
         </ul>
-        </div>
-        To know more about creating a <a class="links1" href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request">Pull Request</a>. 
-</p>
-</div>
-<p style="font-size:2rem">𝕿𝖍𝖆𝖓𝖐𝖘 𝖋𝖔𝖗 𝕽𝖊𝖆𝖉𝖎𝖓𝖌!😊</p>
-</div>
-<div style="height:5vh;"></div>
+      </div>
 
-</body>
+      <div class="htwo">
+        <h3 class="i1">History of React</h3>
+        <p class="bodycolor">
+          <strong>Jordan Walke</strong>, a software engineer at Facebook,
+          created React. His early prototype was called "FaxJS". React was
+          released as open source in 2013.
+        </p>
+      </div>
+
+      <div class="hthree">
+        <h3 class="i1">Features of React</h3>
+        <ul>
+          <li>
+            It uses JSX, a syntax extension that lets you write HTML-like markup
+            inside JavaScript.
+          </li>
+          <li>
+            A large ecosystem of tools covers needs beyond the UI, such as
+            routing and state management.
+          </li>
+          <li>You can build both web and mobile apps with it.</li>
+          <li>It is popular, approachable and has good debugging tools.</li>
+        </ul>
+      </div>
+
+      <div class="hthree">
+        <h3 class="i1">React Hooks</h3>
+        <p class="bodycolor">
+          Hooks let function components use state and other React features, and
+          make logic easier to reuse. A common example is
+          <strong>useState()</strong>.
+        </p>
+        <ul>
+          <li>
+            <strong>useState()</strong> takes an initial value and returns an
+            array with two items.
+          </li>
+          <li>
+            The first is the current value. The second is a function that
+            updates it.
+          </li>
+        </ul>
+        <header class="hero">
+          <img
+            class="hero-img"
+            src="../img/img4.png"
+            alt="Example of the useState hook"
+          />
+        </header>
+      </div>
+
+      <div class="hthree">
+        <h3 class="i1">Pros and Cons</h3>
+        <h4>Pros</h4>
+        <ul>
+          <li>It is fairly easy to learn and use.</li>
+          <li>It makes building interactive web apps easier.</li>
+          <li>Its components can be reused.</li>
+          <li>Its apps are easy to test and debug.</li>
+        </ul>
+        <h4>Cons</h4>
+        <ul>
+          <li>Developers may need to learn new ways of doing things.</li>
+          <li>
+            It mainly covers the UI, so you need other tools for a complete
+            project.
+          </li>
+          <li>It changes over time, so older tutorials can be out of date.</li>
+          <li>Some developers find JSX hard to grasp at first.</li>
+        </ul>
+      </div>
+
+      <div class="hfour">
+        <h3 class="i1">React Components</h3>
+        <header class="hero">
+          <img
+            class="hero-img"
+            src="../img/img5.png"
+            alt="Example of a React component"
+          />
+        </header>
+        <h4>Key ideas</h4>
+        <ul>
+          <li>
+            <strong>Reusability:</strong> a component made for one place can be
+            used elsewhere.
+          </li>
+          <li>
+            <strong>Nesting:</strong> components can contain other components.
+          </li>
+          <li>
+            <strong>Rendering:</strong> a component describes what should
+            appear, and React updates the page.
+          </li>
+          <li>
+            <strong>Props:</strong> a component can receive data from its
+            parent.
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="height: 6vh"></div>
+
+    <footer class="foot">
+      <div>Connect with me</div>
+      <ul>
+        <li class="inline elements">
+          <a href="https://github.com/babbu47">GitHub</a>
+        </li>
+        <li class="inline elements">
+          <a href="https://twitter.com/SARTHAK09771138">Twitter</a>
+        </li>
+        <li class="inline elements">
+          <a href="https://www.linkedin.com/in/sarthak-bartwal-808315261/"
+            >LinkedIn</a
+          >
+        </li>
+      </ul>
+    </footer>
+  </body>
 </html>
